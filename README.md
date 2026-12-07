@@ -2,6 +2,8 @@
 
 A secure, embeddable, WASM-based sandbox for AI agents. 80+ built-in CLI tools, a full shell interpreter, a JavaScript runtime, safe HTTP networking, <13ms startup, no Docker/VMs required.
 
+Need a full Linux or macOS VM, with a desktop and browser your agent can drive? See [kumoba](https://github.com/Parassharmaa/kumoba): real VMs that boot in under a second, on your laptop or your servers.
+
 ## Installation
 
 ### Rust
